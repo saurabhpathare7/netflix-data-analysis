@@ -15,7 +15,3 @@ This project analyzes Netflix data using Pandas, NumPy, Matplotlib, and Seaborn.
 - NumPy
 - Matplotlib
 - Seaborn
-
-## ▶️ How to Run
-```bash
-python main.py
